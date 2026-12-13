@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>World rankings | WARIO</title>
+<title>World rankings | Skeeboard</title>
 <meta name="description" content="Skeeball rankings by ARM index, with players from cities around the world.">
-<link rel="canonical" href="https://quarterback.github.io/skeecalc/rankings.html">
+<link rel="canonical" href="https://www.skeeboard.com/rankings.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="WARIO">
-<meta property="og:title" content="World rankings | WARIO">
+<meta property="og:site_name" content="Skeeboard">
+<meta property="og:title" content="World rankings | Skeeboard">
 <meta property="og:description" content="Skeeball rankings by ARM index, with players from cities around the world.">
-<meta property="og:url" content="https://quarterback.github.io/skeecalc/rankings.html">
-<meta property="og:image" content="https://quarterback.github.io/skeecalc/assets/og-card.png">
+<meta property="og:url" content="https://www.skeeboard.com/rankings.html">
+<meta property="og:image" content="https://www.skeeboard.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="WARIO scorecard showing five game scores and an ARM index of 14.3.">
+<meta property="og:image:alt" content="Skeeboard scorecard showing five game scores and an ARM index of 14.3.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="World rankings | WARIO">
+<meta name="twitter:title" content="World rankings | Skeeboard">
 <meta name="twitter:description" content="Skeeball rankings by ARM index, with players from cities around the world.">
-<meta name="twitter:image" content="https://quarterback.github.io/skeecalc/assets/og-card.png">
+<meta name="twitter:image" content="https://www.skeeboard.com/assets/og-card.png">
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,800&amp;f[]=satoshi@400,500,700&amp;display=swap">
 <link rel="stylesheet" href="assets/site.css">
@@ -28,8 +28,9 @@
 <a class="skip" href="#main">Skip to the rankings</a>
 <div class="page">
   <header class="site-header">
-    <a class="wordmark" href="index.html">WARIO</a>
-    <nav class="site-nav" aria-label="Main">
+    <a class="wordmark" href="index.html">skeeboard<span aria-hidden="true">.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
       <a href="index.html">Post a session</a>
       <a href="rankings.html" aria-current="page">Rankings</a>
       <a href="how-it-works.html">How it works</a>
@@ -39,24 +40,24 @@
   <main id="main">
     <div class="intro">
       <h1>World rankings</h1>
-      <p class="standfirst" id="standfirst">Players with at least 20 sessions, ranked by ARM index.</p>
+      <p class="standfirst" id="standfirst">The official WARIO rankings. Players with at least 20 sessions, ranked by ARM index.</p>
     </div>
 
     <div class="filters" role="group" aria-label="Region" id="regions"></div>
 
-    <div class="finders">
-      <div class="field">
+    <div class="finders grid">
+      <div class="field" style="--sm:4;--md:4;--lg:3">
         <label class="label" for="city">City</label>
         <select class="input" id="city"></select>
       </div>
-      <div class="field">
+      <div class="field" style="--sm:4;--md:4;--lg:4">
         <label class="label" for="search">Find a player</label>
         <input class="input" id="search" type="search" autocomplete="off">
       </div>
     </div>
 
-    <div class="rank-layout">
-      <div>
+    <div class="rank-layout grid">
+      <div style="--md:8;--lg:9">
         <table>
           <thead>
             <tr>
@@ -76,12 +77,15 @@
           <p class="status" id="count" role="status"></p>
         </div>
       </div>
-      <aside class="side" aria-labelledby="busy-title">
+      <aside class="side" style="--md:8;--lg:3" aria-labelledby="busy-title">
         <h2 id="busy-title">Busiest cities</h2>
         <ul class="city-list" id="busiest"></ul>
       </aside>
     </div>
   </main>
+  <footer class="site-footer">
+    <p>Skeeboard is the official site of the World Alley Rollers International Organization (WARIO).</p>
+  </footer>
 </div>
 <script src="assets/rankings.js"></script>
 </body>

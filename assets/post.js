@@ -8,6 +8,7 @@
   var witnessInput = document.getElementById('witness');
   var preview = document.getElementById('preview');
   var statusEl = document.getElementById('status');
+  var hero = document.getElementById('hero');
   var indexNumber = document.getElementById('index-number');
   var indexNote = document.getElementById('index-note');
   var indexRank = document.getElementById('index-rank');
@@ -59,12 +60,11 @@
   function renderIndex() {
     var result = Skee.computeIndex(sessions);
     if (result.index === null) {
-      indexNumber.textContent = 'Not rated';
-      indexNumber.className = 'index-number empty';
-      indexNote.textContent = 'Post a session to get your first rating.';
-      indexRank.textContent = '';
+      hero.hidden = true;
+      indexNumber.textContent = '';
       return result;
     }
+    hero.hidden = false;
     indexNumber.textContent = result.index.toFixed(1);
     indexNumber.className = 'index-number';
     if (result.provisional) {
@@ -190,6 +190,7 @@
     var firstBad = null;
     inputs.forEach(function (input, i) {
       var message = Skee.checkScore(input.value, i + 1);
+      if (message && message.indexOf('Enter a score') !== 0) message = 'Game ' + (i + 1) + '. ' + message;
       setError(input, errors[i], message);
       if (message && !firstBad) firstBad = input;
     });

@@ -148,7 +148,7 @@
     data = d;
     document.getElementById('standfirst').textContent =
       d.meta.players.toLocaleString('en-US') + ' players in ' + d.meta.cities + ' cities and ' + d.meta.countries +
-      ' countries. The rankings list players with at least 20 sessions, ordered by ARM index.';
+      ' countries. The official WARIO rankings list players with at least 20 sessions, ordered by ARM index.';
     buildRegions(); buildCities(); buildBusiest(); render();
   }).catch(function () {
     countEl.textContent = 'The rankings did not load. Reload the page to try again.';

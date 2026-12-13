@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Post a session | WARIO</title>
+<title>Post a session | Skeeboard</title>
 <meta name="description" content="Post five skeeball games and get your ARM index, a rating built like a golf handicap.">
-<link rel="canonical" href="https://quarterback.github.io/skeecalc/">
+<link rel="canonical" href="https://www.skeeboard.com/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="WARIO">
-<meta property="og:title" content="Post a session | WARIO">
+<meta property="og:site_name" content="Skeeboard">
+<meta property="og:title" content="Post a session | Skeeboard">
 <meta property="og:description" content="Post five skeeball games and get your ARM index, a rating built like a golf handicap.">
-<meta property="og:url" content="https://quarterback.github.io/skeecalc/">
-<meta property="og:image" content="https://quarterback.github.io/skeecalc/assets/og-card.png">
+<meta property="og:url" content="https://www.skeeboard.com/">
+<meta property="og:image" content="https://www.skeeboard.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="WARIO scorecard showing five game scores and an ARM index of 14.3.">
+<meta property="og:image:alt" content="Skeeboard scorecard showing five game scores and an ARM index of 14.3.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Post a session | WARIO">
+<meta name="twitter:title" content="Post a session | Skeeboard">
 <meta name="twitter:description" content="Post five skeeball games and get your ARM index, a rating built like a golf handicap.">
-<meta name="twitter:image" content="https://quarterback.github.io/skeecalc/assets/og-card.png">
+<meta name="twitter:image" content="https://www.skeeboard.com/assets/og-card.png">
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,800&amp;f[]=satoshi@400,500,700&amp;display=swap">
 <link rel="stylesheet" href="assets/site.css">
@@ -28,8 +28,9 @@
 <a class="skip" href="#main">Skip to the scorecard</a>
 <div class="page">
   <header class="site-header">
-    <a class="wordmark" href="index.html">WARIO</a>
-    <nav class="site-nav" aria-label="Main">
+    <a class="wordmark" href="index.html">skeeboard<span aria-hidden="true">.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
       <a href="index.html" aria-current="page">Post a session</a>
       <a href="rankings.html">Rankings</a>
       <a href="how-it-works.html">How it works</a>
@@ -37,79 +38,76 @@
   </header>
 
   <main id="main">
-    <div class="intro">
-      <h1>Post a session</h1>
-      <p class="standfirst">Enter the scores from five games you played in one visit. WARIO rates the session and updates your index.</p>
-    </div>
+    <section class="hero grid" id="hero" aria-labelledby="index-title" hidden>
+      <div class="index-number" id="index-number" style="--sm:4;--md:8;--lg:8"></div>
+      <div class="hero-aside" style="--sm:4;--md:8;--lg:4">
+        <h2 id="index-title">Your ARM index</h2>
+        <p class="index-note" id="index-note">Post a session to get your first rating.</p>
+        <p class="index-note muted" id="index-rank"></p>
+      </div>
+    </section>
 
-    <div class="workspace">
-      <form class="scorecard" id="scorecard" novalidate>
-        <fieldset class="games">
-          <legend>Your five games</legend>
-          <div class="games-grid">
-          <div class="field">
-            <label class="label" for="g1">Game 1</label>
-            <input class="input score" id="g1" name="g1" type="text" inputmode="numeric" autocomplete="off" aria-describedby="e1">
-            <span class="error" id="e1"></span>
+    <section class="compose section" aria-labelledby="post-title">
+      <h1 id="post-title">Post a session</h1>
+      <p class="standfirst">Enter the scores from five games you played in one visit. Skeeboard rates the session and updates your index.</p>
+
+      <form class="scorecard grid" id="scorecard" novalidate>
+        <div class="field" style="--sm:4;--md:3;--lg:3">
+          <label class="label" for="date">Date played</label>
+          <input class="input" id="date" name="date" type="date" aria-describedby="edate">
+          <span class="error" id="edate"></span>
+        </div>
+        <div class="field" style="--sm:4;--md:5;--lg:5">
+          <label class="label" for="venue">Where you played (optional)</label>
+          <input class="input" id="venue" name="venue" type="text" maxlength="60" autocomplete="off">
+        </div>
+        <div class="field" style="--sm:4;--md:8;--lg:4">
+          <label class="label" for="witness">Witnessed by (optional)</label>
+          <input class="input" id="witness" name="witness" type="text" maxlength="60" autocomplete="off" aria-describedby="witness-hint">
+          <span class="hint" id="witness-hint">The name of someone who watched you play.</span>
+        </div>
+
+        <fieldset class="games" style="--sm:4;--md:8;--lg:9">
+          <legend class="label">Your five games</legend>
+          <div class="score-row">
+            <div class="field">
+              <label class="label" for="g1">Game 1</label>
+              <input class="input score" id="g1" name="g1" type="text" inputmode="numeric" autocomplete="off" aria-describedby="e1">
+            </div>
+            <div class="field">
+              <label class="label" for="g2">Game 2</label>
+              <input class="input score" id="g2" name="g2" type="text" inputmode="numeric" autocomplete="off" aria-describedby="e2">
+            </div>
+            <div class="field">
+              <label class="label" for="g3">Game 3</label>
+              <input class="input score" id="g3" name="g3" type="text" inputmode="numeric" autocomplete="off" aria-describedby="e3">
+            </div>
+            <div class="field">
+              <label class="label" for="g4">Game 4</label>
+              <input class="input score" id="g4" name="g4" type="text" inputmode="numeric" autocomplete="off" aria-describedby="e4">
+            </div>
+            <div class="field">
+              <label class="label" for="g5">Game 5</label>
+              <input class="input score" id="g5" name="g5" type="text" inputmode="numeric" autocomplete="off" aria-describedby="e5">
+            </div>
           </div>
-          <div class="field">
-            <label class="label" for="g2">Game 2</label>
-            <input class="input score" id="g2" name="g2" type="text" inputmode="numeric" autocomplete="off" aria-describedby="e2">
-            <span class="error" id="e2"></span>
-          </div>
-          <div class="field">
-            <label class="label" for="g3">Game 3</label>
-            <input class="input score" id="g3" name="g3" type="text" inputmode="numeric" autocomplete="off" aria-describedby="e3">
-            <span class="error" id="e3"></span>
-          </div>
-          <div class="field">
-            <label class="label" for="g4">Game 4</label>
-            <input class="input score" id="g4" name="g4" type="text" inputmode="numeric" autocomplete="off" aria-describedby="e4">
-            <span class="error" id="e4"></span>
-          </div>
-          <div class="field">
-            <label class="label" for="g5">Game 5</label>
-            <input class="input score" id="g5" name="g5" type="text" inputmode="numeric" autocomplete="off" aria-describedby="e5">
-            <span class="error" id="e5"></span>
-          </div>
+          <div class="score-errors">
+            <span class="error" id="e1"></span><span class="error" id="e2"></span><span class="error" id="e3"></span><span class="error" id="e4"></span><span class="error" id="e5"></span>
           </div>
         </fieldset>
 
-        <p class="preview" id="preview" aria-live="polite"></p>
-
-        <div class="pair">
-          <div class="field">
-            <label class="label" for="date">Date played</label>
-            <input class="input" id="date" name="date" type="date" aria-describedby="edate">
-            <span class="error" id="edate"></span>
-          </div>
-          <div class="field">
-            <label class="label" for="venue">Where you played (optional)</label>
-            <input class="input" id="venue" name="venue" type="text" maxlength="60" autocomplete="off">
-          </div>
-        </div>
-
-        <div class="field">
-          <label class="label" for="witness">Witnessed by (optional)</label>
-          <input class="input" id="witness" name="witness" type="text" maxlength="60" autocomplete="off" aria-describedby="witness-hint">
-          <span class="hint" id="witness-hint">Add the name of someone who watched you play.</span>
-        </div>
-
-        <div class="actions">
+        <div class="actions" style="--sm:4;--md:8;--lg:3">
           <button class="button" type="submit">Post session</button>
+        </div>
+
+        <div class="feedback" style="--sm:4;--md:8;--lg:12">
+          <p class="preview" id="preview" aria-live="polite"></p>
           <p class="status" id="status" role="status" tabindex="-1"></p>
         </div>
       </form>
+    </section>
 
-      <section class="index-panel" aria-labelledby="index-title">
-        <h2 id="index-title">Your ARM index</h2>
-        <div id="index-number" class="index-number empty">Not rated</div>
-        <p class="index-note" id="index-note">Post a session to get your first rating.</p>
-        <p class="index-note muted" id="index-rank"></p>
-      </section>
-    </div>
-
-    <section class="record" aria-labelledby="record-title">
+    <section class="record section" aria-labelledby="record-title">
       <h2 id="record-title">Your record</h2>
       <p class="empty-state" id="record-empty">No sessions yet. Post your first one and your record starts here.</p>
       <ol class="record-list" id="record-list"></ol>
@@ -117,6 +115,10 @@
       <p class="stored-note" id="stored-note" hidden>Your record stays in this browser. Nothing is sent anywhere.</p>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <p>Skeeboard is the official site of the World Alley Rollers International Organization (WARIO).</p>
+  </footer>
 </div>
 <script src="assets/rating.js"></script>
 <script src="assets/post.js"></script>

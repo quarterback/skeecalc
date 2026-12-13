@@ -39,3 +39,17 @@ Ron chose World Alley Rollers International Organization, shortened to WARIO. Th
 ## Follow up: share card and meta tags
 
 Added `assets/og-card.png` (1200 by 630) and Open Graph, Twitter card, canonical and description tags to all three pages. The image URL and canonical links are absolute and use the GitHub Pages address `https://quarterback.github.io/skeecalc/`. If the site moves to its own domain, replace that base in the head of each page. The card was drawn with Bricolage Grotesque as a stand in because Cabinet Grotesk was not reachable here.
+
+## Follow up: name correction and layout rebuild
+
+Ron corrected the name. The site is Skeeboard. WARIO appears only in the footer ("Skeeboard is the official site of the World Alley Rollers International Organization (WARIO)") and on the rankings page, which calls them the official WARIO rankings. The wordmark, titles, share card and meta tags went back to Skeeboard, and the canonical and share image URLs now use https://www.skeeboard.com/.
+
+Ron also said the phone layout looked stitched and worse than the mockups. The CSS was rebuilt on one grid: 4 columns on phones, 8 from 720px and 12 from 1040px, with each block setting its own spans. Changes:
+
+- The index number leads the page once a player has a rating, as in the mockups. With no rating the hero is hidden so the page opens on the form.
+- The five scores sit in one row on every screen, with the button beside them on desktop. Score errors show under the row with the game number.
+- Fields dropped from 60 to 56 pixels, borders from 3 to 2, and headings and spacing follow a fluid scale.
+- The nav collapses into a Menu button on phones.
+- Record rows on phones now take three lines, and the ranking filter chips scroll sideways instead of wrapping.
+
+Checked at 390, 820 and 1280 pixels wide: no sideways overflow, no script errors, and the post, error, delete and menu flows work.

@@ -25,5 +25,11 @@
     });
     label();
     nav.appendChild(btn);
+    var menu = document.querySelector('.menu-toggle');
+    if (menu) menu.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      menu.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menu.textContent = open ? 'Close' : 'Menu';
+    });
   });
 })();
