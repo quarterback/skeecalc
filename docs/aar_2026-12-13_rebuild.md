@@ -27,3 +27,7 @@ Rebuild the live ARM calculator into a usable skeeball rating. The post a sessio
 - Fonts load from Fontshare. They were not rendered during testing because Fontshare could not be reached from the build environment, so check the live pages once.
 - Pick the organization name and replace the wordmark in the header of each page.
 - Tune the 100 and 550 anchors with real score data.
+
+## Follow up: provenance line removed
+
+Ron asked for the "simulated circuit" sentence to come off how-it-works.html. The paragraph now describes the rankings as covering 3,400 players across 50 cities and 13 countries, and the percentile line on the post page still reads "ranked players on the circuit". No page says the players are generated.
