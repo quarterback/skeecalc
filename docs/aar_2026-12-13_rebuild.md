@@ -31,3 +31,7 @@ Rebuild the live ARM calculator into a usable skeeball rating. The post a sessio
 ## Follow up: provenance line removed
 
 Ron asked for the "simulated circuit" sentence to come off how-it-works.html. The paragraph now describes the rankings as covering 3,400 players across 50 cities and 13 countries, and the percentile line on the post page still reads "ranked players on the circuit". No page says the players are generated.
+
+## Follow up: organization name
+
+Ron chose World Alley Rollers International Organization, shortened to WARIO. The header wordmark, page titles, page description, body copy and README now use WARIO. The storage keys `skeeboard.sessions.v1` and `skeeboard.theme` keep their names so records already saved in a browser stay readable.

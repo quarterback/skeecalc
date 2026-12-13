@@ -1,6 +1,6 @@
-# Skeeboard
+# WARIO
 
-Skeeboard rates skeeball players with the ARM index, a rating built the way golf builds a handicap. Players post five games from one visit, the site rates the session, and the index averages their best sessions.
+The World Alley Rollers International Organization (WARIO) rates skeeball players with the ARM index, a rating built the way golf builds a handicap. Players post five games from one visit, the site rates the session, and the index averages their best sessions.
 
 The site is plain HTML, CSS and JavaScript. There is no build step and no server. Host it on any static host, such as GitHub Pages.
 
