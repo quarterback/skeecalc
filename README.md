@@ -1,63 +1,45 @@
-# ARM Rating Calculator
+# Skeeboard
 
-A retro-styled skeeball rating calculator that computes ARM (Alley Roller Mastery) ratings based on 5-game sessions.
+Skeeboard rates skeeball players with the ARM index, a rating built the way golf builds a handicap. Players post five games from one visit, the site rates the session, and the index averages their best sessions.
 
-## Features
+The site is plain HTML, CSS and JavaScript. There is no build step and no server. Host it on any static host, such as GitHub Pages.
 
-- Calculate ARM ratings from 7.0 (beginner) to 25.0+ (elite)
-- Retro pixel art design with animated effects
-- Real-time session total calculation
-- Player name persistence via localStorage
-- Responsive design for mobile and desktop
-- No database required - runs entirely in the browser
+## Pages
 
-## Live Demo
+- `index.html` is the post a session scorecard, the index and the player's record.
+- `rankings.html` lists ranked players with region, city and name filters.
+- `how-it-works.html` explains the rating in plain language.
 
-Deploy this to any static hosting service for instant access.
+## Rating rules
 
-## Deployment Options
+The rules live in `assets/rating.js`, and `tests/rating.test.js` checks them. Run the tests with `node tests/rating.test.js`.
 
-### GitHub Pages
-1. Upload this repository to GitHub
-2. Go to Settings → Pages
-3. Select "Deploy from main branch"
-4. Your app will be live at `username.github.io/repository-name`
+- A session is five games. Each game scores 0 to 900 in steps of 10.
+- Every 25 points of average score adds one point of rating. An average of 100 rates 7.0 and an average of 550 rates 25.0. Ratings stop at 7.0 and 25.0.
+- The index is the average rating of the best 8 of the latest 20 sessions. With fewer than 20 sessions it counts a proportional share of the best sessions and shows as provisional.
+- A player needs 20 sessions to appear in the rankings.
+- A session with a witness name is witnessed. Any other session is self reported. The site does not check either kind.
 
-### Vercel
-1. Connect your GitHub repository to Vercel
-2. Deploy automatically with zero configuration
-3. Get a custom domain like `arm-calculator.vercel.app`
+The 100 and 550 anchors are estimates. Change `LOW_AVERAGE` and `HIGH_AVERAGE` in `assets/rating.js` when real score data says otherwise.
 
-### Netlify
-1. Drag and drop the files to Netlify
-2. Or connect your GitHub repository
-3. Instant deployment with custom domain options
+## Data
 
-## How ARM Rating Works
+A player's record is saved in their own browser under the key `skeeboard.sessions.v1`. Nothing is sent to a server.
 
-The ARM rating system evaluates skeeball performance based on 5-game sessions:
+`data/players.json` holds the ranked players the rankings page reads. It also supplies the percentile line on the scorecard page.
 
-- **Scoring**: Each game scored 0-900 points (increments of 10)
-- **Session Total**: Maximum 4500 points across 5 games
-- **Rating Range**: 7.0 (beginner) to 25.0+ (elite)
-- **Calculation**: Performance compared to expected score for current rating
+## Fonts
 
-### Rating Levels
-- **7.0-9.9**: Beginner Player
-- **10.0-11.9**: Developing Player  
-- **12.0-14.9**: Intermediate Player
-- **15.0-17.9**: Advanced Player
-- **18.0-19.9**: Expert Player
-- **20.0+**: Elite Player
+Headings use Cabinet Grotesk and body text uses Satoshi, both loaded from Fontshare in each page head. If Fontshare does not load, the pages fall back to the system font.
 
-## Technical Details
+## Themes
 
-- Pure HTML, CSS, and JavaScript
-- No build process required
-- Works offline after initial load
-- Progressive Web App capabilities
-- Cross-browser compatible
+The pages follow the visitor's light or dark setting. The Dark mode and Light mode button in the header overrides it and remembers the choice.
+
+## Deploy
+
+In the repository settings on GitHub, open Pages and publish from the main branch. Every commit to main goes live.
 
 ## License
 
-MIT License - Feel free to use and modify
+MIT License

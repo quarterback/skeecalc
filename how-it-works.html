@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works | Skeeboard</title>
+<meta name="description" content="How Skeeboard turns five skeeball games into a session rating and an ARM index.">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,800&amp;f[]=satoshi@400,500,700&amp;display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="page">
+  <header class="site-header">
+    <a class="wordmark" href="index.html">skeeboard</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Post a session</a>
+      <a href="rankings.html">Rankings</a>
+      <a href="how-it-works.html" aria-current="page">How it works</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="intro">
+      <h1>How it works</h1>
+      <p class="standfirst">The ARM index is a skeeball rating built the way golf builds a handicap. It uses your own scores from recent visits, so it moves when your game moves.</p>
+    </div>
+
+    <div class="prose">
+      <h2>What counts as a session</h2>
+      <p>A session is five games played in one visit. Each game scores from 0 to 900 in steps of 10, since nine balls can score at most 100 each. Skeeboard averages the five games to rate the session.</p>
+
+      <h2>How a session gets a rating</h2>
+      <p>Every 25 points of average score adds one point of rating. Ratings run from 7.0 to 25.0, and a few averages show how the scale lines up.</p>
+      <ul class="steps">
+        <li><span>Average of 100</span><strong>7.0</strong></li>
+        <li><span>Average of 200</span><strong>11.0</strong></li>
+        <li><span>Average of 300</span><strong>15.0</strong></li>
+        <li><span>Average of 400</span><strong>19.0</strong></li>
+        <li><span>Average of 550</span><strong>25.0</strong></li>
+      </ul>
+      <p>These starting points come from early estimates of typical scores. They will shift as more real scores come in.</p>
+
+      <h2>How the index works</h2>
+      <p>Your ARM index is the average rating of your best eight sessions out of your latest 20. Using only your best sessions keeps one rough night from dragging you down. Using 20 sessions keeps one lucky night from lifting you far.</p>
+      <p>Because the index leans on your good sessions, it sits a little above your typical rating. Golf handicaps work the same way. With fewer than 20 sessions your index is provisional and counts a proportional share of your best sessions. You need 20 sessions to appear in the rankings.</p>
+
+      <h2>Witnessed and self reported sessions</h2>
+      <p>A witnessed session carries the name of someone who watched you play. Witnessed sessions are harder to inflate, so they are the ones a verified rating will lean on. For now Skeeboard saves your record in your own browser and doesn't check any session.</p>
+
+      <h2>The rankings</h2>
+      <p>The rankings come from a simulated circuit of 3,400 players spread across 50 cities and 13 countries, with a few busy hubs and a long tail of smaller scenes. Your own index is compared against the ranked players on that circuit. Nothing you post leaves your browser.</p>
+    </div>
+  </main>
+</div>
+</body>
+</html>
