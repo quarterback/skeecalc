@@ -35,3 +35,7 @@ Ron asked for the "simulated circuit" sentence to come off how-it-works.html. Th
 ## Follow up: organization name
 
 Ron chose World Alley Rollers International Organization, shortened to WARIO. The header wordmark, page titles, page description, body copy and README now use WARIO. The storage keys `skeeboard.sessions.v1` and `skeeboard.theme` keep their names so records already saved in a browser stay readable.
+
+## Follow up: share card and meta tags
+
+Added `assets/og-card.png` (1200 by 630) and Open Graph, Twitter card, canonical and description tags to all three pages. The image URL and canonical links are absolute and use the GitHub Pages address `https://quarterback.github.io/skeecalc/`. If the site moves to its own domain, replace that base in the head of each page. The card was drawn with Bricolage Grotesque as a stand in because Cabinet Grotesk was not reachable here.
