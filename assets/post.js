@@ -70,7 +70,7 @@
     if (result.provisional) {
       var need = Skee.WINDOW - result.used;
       indexNote.textContent = 'Provisional, based on ' + Skee.apNumber(result.used) + ' ' + (result.used === 1 ? 'session' : 'sessions') +
-        '. Post ' + Skee.apNumber(need) + ' more to qualify for the rankings.';
+        '. Add ' + Skee.apNumber(need) + ' more to qualify for the rankings.';
       indexRank.textContent = '';
     } else {
       indexNote.textContent = 'Counts your best ' + Skee.apNumber(Skee.BEST) + ' of your latest ' + Skee.WINDOW + ' sessions.';
@@ -199,7 +199,7 @@
     else if (dateInput.value > todayIso()) dateMessage = 'Choose today or an earlier date.';
     setError(dateInput, dateError, dateMessage);
     if (dateMessage && !firstBad) firstBad = dateInput;
-    if (firstBad) { firstBad.focus(); statusEl.textContent = 'Fix the highlighted fields and post again.'; return; }
+    if (firstBad) { firstBad.focus(); statusEl.textContent = 'Fix the highlighted fields and calculate again.'; return; }
 
     var session = {
       id: String(Date.now()) + Math.random().toString(36).slice(2, 6),
@@ -217,8 +217,8 @@
     var result = Skee.computeIndex(sessions);
     refresh();
     say(saved
-      ? 'Session posted. It rates ' + Skee.sessionRating(session).toFixed(1) + '.'
-      : 'Session posted, but this browser would not save it.');
+      ? 'Index calculated. This session rates ' + Skee.sessionRating(session).toFixed(1) + '.'
+      : 'This session rates ' + Skee.sessionRating(session).toFixed(1) + ', but this browser would not save it.');
     statusEl.focus();
     void result;
   });

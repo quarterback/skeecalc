@@ -3,35 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Post a session | Skeeboard</title>
-<meta name="description" content="Post five skeeball games and get your ARM index, a rating built like a golf handicap.">
+<title>Skeeball handicap calculator and skill index | Skeeboard</title>
+<meta name="description" content="Free skeeball handicap calculator. Enter five games to get your session rating and ARM skill index, a score built like a golf handicap.">
 <link rel="canonical" href="https://www.skeeboard.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Skeeboard">
-<meta property="og:title" content="Post a session | Skeeboard">
-<meta property="og:description" content="Post five skeeball games and get your ARM index, a rating built like a golf handicap.">
+<meta property="og:title" content="Skeeball handicap calculator and skill index | Skeeboard">
+<meta property="og:description" content="Free skeeball handicap calculator. Enter five games to get your session rating and ARM skill index, a score built like a golf handicap.">
 <meta property="og:url" content="https://www.skeeboard.com/">
 <meta property="og:image" content="https://www.skeeboard.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Skeeboard scorecard showing five game scores and an ARM index of 14.3.">
+<meta property="og:image:alt" content="Skeeboard skeeball handicap calculator showing five game scores and an ARM index of 14.3.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Post a session | Skeeboard">
-<meta name="twitter:description" content="Post five skeeball games and get your ARM index, a rating built like a golf handicap.">
+<meta name="twitter:title" content="Skeeball handicap calculator and skill index | Skeeboard">
+<meta name="twitter:description" content="Free skeeball handicap calculator. Enter five games to get your session rating and ARM skill index, a score built like a golf handicap.">
 <meta name="twitter:image" content="https://www.skeeboard.com/assets/og-card.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Skeeboard skeeball handicap calculator","url":"https://www.skeeboard.com/","applicationCategory":"SportsApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","description":"Calculates a skeeball handicap style rating, the ARM skill index, from five game scores.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"World Alley Rollers International Organization","alternateName":"WARIO"}}
+</script>
 <link rel="preload" href="assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/theme.js"></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to the scorecard</a>
+<a class="skip" href="#main">Skip to the calculator</a>
 <div class="page">
   <header class="site-header">
     <a class="wordmark" href="index.html">skeeboard<span aria-hidden="true">.</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
-      <a href="index.html" aria-current="page">Post a session</a>
+      <a href="index.html" aria-current="page">Calculator</a>
       <a href="rankings.html">Rankings</a>
       <a href="how-it-works.html">How it works</a>
     </nav>
@@ -41,15 +44,15 @@
     <section class="hero grid" id="hero" aria-labelledby="index-title" hidden>
       <div class="index-number" id="index-number" style="--sm:4;--md:8;--lg:8"></div>
       <div class="hero-aside" style="--sm:4;--md:8;--lg:4">
-        <h2 id="index-title">Your ARM index</h2>
-        <p class="index-note" id="index-note">Post a session to get your first rating.</p>
+        <h2 id="index-title">Your ARM skill index</h2>
+        <p class="index-note" id="index-note">Enter five games to get your first rating.</p>
         <p class="index-note muted" id="index-rank"></p>
       </div>
     </section>
 
     <section class="compose section" aria-labelledby="post-title">
-      <h1 id="post-title">Post a session</h1>
-      <p class="standfirst">Enter the scores from the five games you played in one visit.</p>
+      <h1 id="post-title">Skeeball handicap calculator</h1>
+      <p class="standfirst">Enter the scores from five games you played in one visit to rate the session and calculate your ARM skill index, a rating built like a golf handicap.</p>
 
       <form class="scorecard grid" id="scorecard" novalidate>
         <div class="field" style="--sm:4;--md:3;--lg:3">
@@ -97,7 +100,7 @@
         </fieldset>
 
         <div class="actions" style="--sm:4;--md:8;--lg:3">
-          <button class="button" type="submit">Post session</button>
+          <button class="button" type="submit">Calculate index</button>
         </div>
 
         <div class="feedback" style="--sm:4;--md:8;--lg:12">

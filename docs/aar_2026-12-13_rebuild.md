@@ -65,3 +65,13 @@ Editorial pass, done by hand against Ron's rules (plain language, AP style, sent
 - ARM is spelled out once, and the rankings paragraph names WARIO as publisher.
 - The post page standfirst drops the second sentence, the legend reads Scores, the empty record line no longer pairs two clauses, and the percentile line no longer says "on the circuit".
 - The share card headline changed from a two sentence couplet to one plain line.
+
+## Follow up: calculator positioning and search
+
+Ron said "Post a session" gave no context and that the site should read as a skeeball handicap calculator, with the share card and search copy built around that.
+
+- Home page h1 is now "Skeeball handicap calculator". The standfirst says to enter five games to rate the session and calculate the ARM skill index, a rating built like a golf handicap. The button reads "Calculate index" and the status line reads "Index calculated. This session rates 14.3." The nav label is Calculator.
+- Titles and descriptions: home "Skeeball handicap calculator and skill index", rankings "Skeeball rankings by skill index", how it works "How the skeeball handicap works". Each page has a canonical link, Open Graph and Twitter tags that match.
+- Added WebApplication structured data on the home page, `robots.txt` and `sitemap.xml` using https://www.skeeboard.com/.
+- The share card now reads "Skeeball handicap calculator" with the skill index line under it.
+- Ron should add the site in Google Search Console and submit the sitemap. That step needs his Google account.
