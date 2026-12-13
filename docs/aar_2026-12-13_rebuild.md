@@ -53,3 +53,15 @@ Ron also said the phone layout looked stitched and worse than the mockups. The C
 - Record rows on phones now take three lines, and the ranking filter chips scroll sideways instead of wrapping.
 
 Checked at 390, 820 and 1280 pixels wide: no sideways overflow, no script errors, and the post, error, delete and menu flows work.
+
+## Follow up: fonts and editorial pass
+
+Fonts. Ron asked for the type from the mockups. The site now uses Syne 800 for the wordmark, headings, buttons and the large index number, and Inter for text and for small numbers (ratings, ranks, score boxes) because Syne's digits are hard to read at small sizes. The font files live in `assets/fonts/` with their licenses, so nothing loads from Fontshare or any other host. The share card uses the same pair.
+
+Editorial pass, done by hand against Ron's rules (plain language, AP style, sentence case, no couplets, no explainer style headings). Prosekeep was not run, because the install was blocked by an automatic safety check. Run it from the repo if you want a tool pass.
+
+- How it works headings are now plain nouns: Sessions, Session ratings, The index, Witnessed sessions, Rankings.
+- Removed the parallel "rough night, lucky night" sentence, the filler about a long tail of smaller scenes, and the "Golf handicaps work the same way" sentence.
+- ARM is spelled out once, and the rankings paragraph names WARIO as publisher.
+- The post page standfirst drops the second sentence, the legend reads Scores, the empty record line no longer pairs two clauses, and the percentile line no longer says "on the circuit".
+- The share card headline changed from a two sentence couplet to one plain line.

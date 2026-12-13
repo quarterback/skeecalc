@@ -85,7 +85,7 @@
       if (!rankedIndexes || !rankedIndexes.length) return;
       var below = rankedIndexes.filter(function (v) { return v < index; }).length;
       var pct = Math.round(100 * below / rankedIndexes.length);
-      indexRank.textContent = 'Higher than ' + pct + '% of the ' + rankedIndexes.length + ' ranked players on the circuit.';
+      indexRank.textContent = 'Higher than ' + pct + '% of the ' + rankedIndexes.length + ' ranked players.';
     }
     if (rankedIndexes) { show(); return; }
     fetch('data/players.json').then(function (r) { return r.json(); }).then(function (data) {

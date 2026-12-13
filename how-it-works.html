@@ -19,8 +19,8 @@
 <meta name="twitter:title" content="How it works | Skeeboard">
 <meta name="twitter:description" content="How Skeeboard turns five skeeball games into a session rating and an ARM index.">
 <meta name="twitter:image" content="https://www.skeeboard.com/assets/og-card.png">
-<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,800&amp;f[]=satoshi@400,500,700&amp;display=swap">
+<link rel="preload" href="assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/theme.js"></script>
 </head>
@@ -40,15 +40,15 @@
   <main id="main">
     <div class="intro">
       <h1>How it works</h1>
-      <p class="standfirst">The ARM index is a skeeball rating built the way golf builds a handicap. It uses your own scores from recent visits, so it moves when your game moves.</p>
+      <p class="standfirst">The Alley Roller Mastery (ARM) index rates skeeball players the way a handicap rates golfers. It comes from your own scores on recent visits, so it moves as your game changes.</p>
     </div>
 
     <div class="grid"><div class="prose" style="--md:8;--lg:8">
-      <h2>What counts as a session</h2>
+      <h2>Sessions</h2>
       <p>A session is five games played in one visit. Each game scores from 0 to 900 in steps of 10, since nine balls can score at most 100 each. Skeeboard averages the five games to rate the session.</p>
 
-      <h2>How a session gets a rating</h2>
-      <p>Every 25 points of average score adds one point of rating. Ratings run from 7.0 to 25.0, and a few averages show how the scale lines up.</p>
+      <h2>Session ratings</h2>
+      <p>Every 25 points of average score adds one point of rating. Ratings run from 7.0 to 25.0. These averages show the scale.</p>
       <ul class="steps">
         <li><span>Average of 100</span><strong>7.0</strong></li>
         <li><span>Average of 200</span><strong>11.0</strong></li>
@@ -58,15 +58,15 @@
       </ul>
       <p>These starting points come from early estimates of typical scores. They will shift as more real scores come in.</p>
 
-      <h2>How the index works</h2>
-      <p>Your ARM index is the average rating of your best eight sessions out of your latest 20. Using only your best sessions keeps one rough night from dragging you down. Using 20 sessions keeps one lucky night from lifting you far.</p>
-      <p>Because the index leans on your good sessions, it sits a little above your typical rating. Golf handicaps work the same way. With fewer than 20 sessions your index is provisional and counts a proportional share of your best sessions. You need 20 sessions to appear in the rankings.</p>
+      <h2>The index</h2>
+      <p>Your ARM index is the average rating of your best eight sessions out of your latest 20. A single rough night or lucky night moves it very little.</p>
+      <p>Because the index uses your best sessions, it sits a little above your typical rating, as a golf handicap does. With fewer than 20 sessions the index is provisional and counts a share of your best sessions in proportion. A player needs 20 sessions to appear in the rankings.</p>
 
-      <h2>Witnessed and self reported sessions</h2>
-      <p>A witnessed session carries the name of someone who watched you play. Witnessed sessions are harder to inflate, so they are the ones a verified rating will lean on. For now Skeeboard saves your record in your own browser and doesn't check any session.</p>
+      <h2>Witnessed sessions</h2>
+      <p>A witnessed session carries the name of someone who watched you play. Witnessed sessions are harder to inflate, so a verified rating will rely on them. For now Skeeboard saves your record in your own browser and does not check witness names.</p>
 
-      <h2>The rankings</h2>
-      <p>The rankings cover 3,400 players across 50 cities and 13 countries, with a few busy hubs and a long tail of smaller scenes. Your own index is compared against the ranked players. Nothing you post leaves your browser.</p>
+      <h2>Rankings</h2>
+      <p>The World Alley Rollers International Organization (WARIO) publishes the rankings. They list 3,400 players in 50 cities and 13 countries. Once you have 20 sessions, the post page shows where your index falls among them. Nothing you post leaves your browser.</p>
     </div></div>
   </main>
   <footer class="site-footer">
